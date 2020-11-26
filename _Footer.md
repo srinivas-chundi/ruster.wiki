@@ -1,1 +1,1 @@
-Goto Contents
+Goto [[Home]]
